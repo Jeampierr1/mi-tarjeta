@@ -6,3 +6,37 @@
   border: 2px solid #2563eb;
   margin-bottom: 14px;
 }
+
+.card {
+  width: 100%;
+  max-width: 380px;
+  background-color: #1b1f27;
+  border: 1px solid #2d3340;
+  border-radius: 16px;
+  padding: 28px;
+
+  /* Activamos Flexbox */
+  display: flex;
+  flex-direction: column; /* Organiza los elementos en columna (uno debajo de otro) */
+  align-items: center;    /* Centra todo horizontalmente dentro de la tarjeta */
+  text-align: center;     /* Centra el texto */
+}
+.social-links {
+  display: flex;          /* Activamos Flexbox en este contenedor */
+  flex-direction: row;    /* Alinea los enlaces de izquierda a derecha (en fila) */
+  justify-content: center;/* Centra el grupo de enlaces */
+  gap: 16px;              /* Espacio exacto de 16px entre cada enlace */
+  margin-top: 20px;
+}
+
+.social-links a {
+  color: #93c5fd;
+  text-decoration: none;
+  font-size: 0.9rem;
+  font-weight: 500;
+}
+
+.social-links a:hover {
+  text-decoration: underline;
+  color: #ffffff;
+}
