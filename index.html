@@ -1,17 +1,97 @@
-<main class="card">
-    <img class="avatar" src="avatar.jpg" alt="Foto de perfil de Jeampier" />
-    <span class="badge">En formación</span>
-    <h1>Jeampier</h1>
-    <p class="bio">
-      Aprendiendo desarrollo web, Java y control de versiones desde cero.
-    </p>
-    <p class="stack">HTML5 · CSS · GitHub</p>
-    <a class="btn" href="https://github.com/Jeampierr1" target="_blank" rel="noopener noreferrer">
-      Ver GitHub
-    </a>
-    <div class="social-links">
-      <a href="https://github.com/Jeampierr1" target="_blank" rel="noopener noreferrer">GitHub</a>
-      <a href="#" target="_blank">LinkedIn</a>
-      <a href="#" target="_blank">Portfolio</a>
-    </div>
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Jeampier | Desarrollador Web & Software</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- Navegación superior fija -->
+  <header class="navbar">
+    <div class="logo">Jeampier<span>.dev</span></div>
+    <nav class="nav-links">
+      <a href="#perfil">Sobre mí</a>
+      <a href="#proyectos">Proyectos</a>
+      <a href="#contacto">Contacto</a>
+    </nav>
+  </header>
+
+  <!-- Contenido Principal -->
+  <main class="container">
+
+    <!-- Sección 1: Tarjeta Hero / Perfil -->
+    <section id="perfil" class="hero-card">
+      <img class="avatar" src="avatar.jpg" alt="Foto de perfil de Jeampier" />
+      <span class="badge" id="status-badge">Disponible para proyectos</span>
+      <h1>Hola, soy Jeampier 👋</h1>
+      <p class="bio">
+        Desarrollador en formación apasionado por crear aplicaciones web modernas, limpias y eficientes. Aprendiendo JavaScript, TypeScript, React y Java.
+      </p>
+      
+      <div class="skills-grid" aria-label="Tecnologías principales">
+        <div class="skill-box">HTML5</div>
+        <div class="skill-box">CSS3 & Grid</div>
+        <div class="skill-box">Git & GitHub</div>
+        <div class="skill-box">JavaScript</div>
+      </div>
+
+      <div class="action-buttons">
+        <a class="btn primary-btn" href="https://github.com/Jeampierr1" target="_blank" rel="noopener noreferrer">
+          Mi GitHub
+        </a>
+        <button class="btn secondary-btn" id="toggle-status" type="button">
+          Cambiar estado
+        </button>
+      </div>
+
+      <div class="social-links">
+        <a href="https://github.com/Jeampierr1" target="_blank" rel="noopener noreferrer">GitHub</a>
+        <a href="#" target="_blank">LinkedIn</a>
+        <a href="#" target="_blank">Correo</a>
+      </div>
+    </section>
+
+    <!-- Sección 2: Grilla de Proyectos -->
+    <section id="proyectos" class="projects-section">
+      <h2 class="section-title">Mis Proyectos</h2>
+      <div class="projects-grid">
+        
+        <article class="project-card">
+          <div class="project-tag">HTML & CSS</div>
+          <h3>Tarjeta de Presentación</h3>
+          <p>Diseño web responsivo con Flexbox, CSS Grid y control de versiones profesional en GitHub.</p>
+          <a class="project-link" href="https://github.com/Jeampierr1/mi-tarjeta" target="_blank">Ver Código →</a>
+        </article>
+
+        <article class="project-card">
+          <div class="project-tag">JavaScript ES6+</div>
+          <h3>Lógica de Interacción</h3>
+          <p>Manejo del DOM, variables dinámicas y manipulación de eventos en tiempo real.</p>
+          <a class="project-link" href="#">En construcción...</a>
+        </article>
+
+      </div>
+    </section>
+
+    <!-- Sección 3: Formulario de Contacto -->
+    <section id="contacto" class="contact-section">
+      <h2 class="section-title">Contacto</h2>
+      <form class="contact-form" id="contact-form">
+        <input type="text" placeholder="Tu nombre" required />
+        <input type="email" placeholder="Tu correo electrónico" required />
+        <textarea placeholder="Tu mensaje..." rows="4" required></textarea>
+        <button type="submit" class="btn primary-btn">Enviar Mensaje</button>
+      </form>
+    </section>
+
   </main>
+
+  <footer class="footer">
+    <p>© 2026 Jeampier — Construido desde cero con HTML5, CSS y JavaScript.</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
